@@ -8,6 +8,12 @@ Versiyalar [Semantic Versioning](https://semver.org/) bo'yicha yuritiladi: `MAJO
 
 Bu versiya foydalanuvchiga do'konda va Profil ekranida ko'rinadi (`app.json` → `expo.version`). Do'kondagi build raqamlarini (Android `versionCode`, iOS `buildNumber`) EAS har production build'da o'zi oshiradi.
 
+## [1.2.1] — 2026-12-12
+
+### O'zgartirildi
+- Server manzili yangilandi: **`https://aiassist.zoomaiplus.uz`**. Eski `https://83-69-136-154.sslip.io` server endi ishlamaydi. Manzil `eas.json` (preview va production), `.env.example` va README'da almashtirildi.
+- Maxfiylik siyosati sahifasining yangi manzili: `https://aiassist.zoomaiplus.uz/privacy.html`. Uni App Store Connect va Play Console'da ham yangilash kerak.
+
 ## [1.2.0] — 2026-11-11
 
 ### O'zgartirildi

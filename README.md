@@ -8,8 +8,8 @@ Backend (server) tayyor va ishlab turibdi, unga tegish kerak emas:
 
 | | |
 |---|---|
-| API | `https://83-69-136-154.sslip.io` |
-| Maxfiylik siyosati (do'konlar uchun) | `https://83-69-136-154.sslip.io/privacy.html` |
+| API | `https://aiassist.zoomaiplus.uz` |
+| Maxfiylik siyosati (do'konlar uchun) | `https://aiassist.zoomaiplus.uz/privacy.html` |
 
 ---
 
@@ -80,7 +80,7 @@ Ekran rasmlarini (screenshot) telefondan olasiz: Ovoz, O'rganish, Buzilish va Pr
 |---|---|
 | Nomi | AI assist |
 | Kategoriya | Business (yoki Education) |
-| Maxfiylik siyosati URL | https://83-69-136-154.sslip.io/privacy.html |
+| Maxfiylik siyosati URL | https://aiassist.zoomaiplus.uz/privacy.html |
 | Narx | Bepul, reklamasiz, ichki xaridsiz |
 | Yosh chegarasi | 4+ / Everyone |
 | Shifrlash (Apple export compliance) | Faqat standart HTTPS. `app.json` da `ITSAppUsesNonExemptEncryption: false` qo'yilgan |
@@ -99,7 +99,7 @@ Qisqa tavsif:
 
 Ro'yxatdan o'tish yo'q, hisoblarni depo administratori yaratadi. Shuning uchun:
 
-1. **Test hisob.** Apple va Google tekshiruvchilariga test hisob kerak. Loyiha egasi admin panelda (`https://83-69-136-154.sslip.io` → Foydalanuvchilar) alohida test foydalanuvchi yaratib beradi. Login va parolni App Store Connect → *App Review Information → Sign-in required* va Play Console → *App access* bo'limiga yozing.
+1. **Test hisob.** Apple va Google tekshiruvchilariga test hisob kerak. Loyiha egasi admin panelda (`https://aiassist.zoomaiplus.uz` → Foydalanuvchilar) alohida test foydalanuvchi yaratib beradi. Login va parolni App Store Connect → *App Review Information → Sign-in required* va Play Console → *App access* bo'limiga yozing.
 2. **Tekshiruvchi uchun izoh** (App Review Notes):
    > Internal app for locomotive drivers of Uzbekistan Railways. Accounts are created by the depot administrator; there is no public sign-up. Use the demo account above. After login the app asks to set a 4-digit PIN (any digits).
 3. **Apple talabi.** Agar Apple ilovani "faqat ichki xodimlar uchun" deb rad etsa, **Unlisted App Distribution** so'rovini yuboring (ilova faqat havola orqali ochiladi): https://developer.apple.com/contact/request/unlisted-app/
